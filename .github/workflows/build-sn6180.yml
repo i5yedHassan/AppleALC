@@ -1,0 +1,30 @@
+name: Build AppleALC (SN6180)
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout AppleALC
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Fetch Lilu & MacKernelSDK
+        run: |
+          cd ..
+          git clone --depth=1 https://github.com/acidanthera/MacKernelSDK.git
+          git clone --depth=1 https://github.com/acidanthera/Lilu.git
+
+      - name: Build Release
+        run: |
+          xcodebuild -project AppleALC.xcodeproj -configuration Release -derivedDataPath build
+
+      - name: Upload Kext
+        uses: actions/upload-artifact@v4
+        with:
+          name: AppleALC-SN6180-Release
+          path: |
+            build/Build/Products/Release/AppleALC.kext
+            build/Build/Products/Release/PinConfigs.kext
