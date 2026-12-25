@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LayoutID</key>
+	<integer>102</integer>
+	<key>PathMapRef</key>
+	<array>
+		<dict>
+			<key>CodecID</key>
+			<integer>351346897</integer>
+			<key>Layouts</key>
+			<array>
+				<dict>
+					<key>Comment</key>
+					<string>Conexant SN6180 - HP (0x16), Speaker (0x17), Ext Mic (0x19), Int Mic (0x1a)</string>
+					<key>PathMap</key>
+					<array>
+						<dict>
+							<key>NodeID</key>
+							<integer>22</integer>
+							<key>Outputs</key>
+							<array>
+								<integer>16</integer>
+							</array>
+						</dict>
+						<dict>
+							<key>NodeID</key>
+							<integer>23</integer>
+							<key>Outputs</key>
+							<array>
+								<integer>17</integer>
+							</array>
+						</dict>
+						<dict>
+							<key>NodeID</key>
+							<integer>19</integer>
+							<key>Inputs</key>
+							<array>
+								<integer>25</integer>
+							</array>
+						</dict>
+						<dict>
+							<key>NodeID</key>
+							<integer>20</integer>
+							<key>Inputs</key>
+							<array>
+								<integer>26</integer>
+							</array>
+						</dict>
+					</array>
+				</dict>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
