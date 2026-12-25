@@ -19,7 +19,7 @@ jobs:
 
       - name: Build Release
         run: |
-          xcodebuild -project AppleALC.xcodeproj -configuration Release -derivedDataPath build
+          xcodebuild -project AppleALC.xcodeproj -scheme AppleALC -configuration Release -derivedDataPath build
 
       - name: Upload Kext
         uses: actions/upload-artifact@v4
