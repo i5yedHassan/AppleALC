@@ -65,6 +65,29 @@
 					<true/>
 				</dict>
 				<dict>
+					<key>CFBundleIdentifier</key>
+					<string>as.vit9696.PinConfigs</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>
+					QBw2AQARHTYBAT4cNgEBBxw2AQBgpBcdNgEBBqEeNgEBIKYfNgEBBqQeNgEB
+					IKYfNgEBBgwwAgEYDAIB
+					</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>IOClass</key>
+					<string>HDAHardwareConfigDriver</string>
+					<key>IOMatchCategory</key>
+					<string>HDAHardwareConfigDriver</string>
+					<key>IONameMatch</key>
+					<string>SN6180</string>
+					<key>IOProviderClass</key>
+					<string>AppleHDAController</string>
+					<key>LayoutID</key>
+					<integer>102</integer>
+				</dict>
+				<dict>
 					<key>AFGLowPowerState</key>
 					<data>AwAAAA==</data>
 					<key>Codec</key>
