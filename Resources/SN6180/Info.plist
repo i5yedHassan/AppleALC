@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Author</key>
+	<string>Custom SN6180 Patch</string>
+	<key>CodecID</key>
+	<integer>351346897</integer>
+	<key>CodecName</key>
+	<string>SN6180</string>
+	<key>Files</key>
+	<dict>
+		<key>Layouts</key>
+		<array>
+			<dict>
+				<key>Id</key>
+				<integer>102</integer>
+				<key>Path</key>
+				<string>layout102.xml</string>
+			</dict>
+		</array>
+		<key>Platforms</key>
+		<array>
+			<dict>
+				<key>Id</key>
+				<integer>102</integer>
+				<key>Path</key>
+				<string>Platforms102.xml</string>
+			</dict>
+		</array>
+	</dict>
+	<key>Revision</key>
+	<array>
+		<integer>1048577</integer>
+	</array>
+	<key>Vendor</key>
+	<string>Conexant</string>
+</dict>
+</plist>
