@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CodecID</key>
+	<integer>351346897</integer>
+	<key>Common</key>
+	<dict>
+		<key>MuteGPIO</key>
+		<integer>0</integer>
+	</dict>
+	<key>PathMaps</key>
+	<array>
+		<dict>
+			<key>PathMapID</key>
+			<integer>102</integer>
+			<key>Outputs</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Headphones</string>
+					<key>NodeID</key>
+					<integer>22</integer>
+					<key>Signal</key>
+					<integer>16</integer>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Internal Speaker</string>
+					<key>NodeID</key>
+					<integer>23</integer>
+					<key>Signal</key>
+					<integer>17</integer>
+				</dict>
+			</array>
+			<key>Inputs</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>External Mic</string>
+					<key>NodeID</key>
+					<integer>25</integer>
+					<key>Signal</key>
+					<integer>19</integer>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Internal Mic</string>
+					<key>NodeID</key>
+					<integer>26</integer>
+					<key>Signal</key>
+					<integer>20</integer>
+				</dict>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
